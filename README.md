@@ -23,11 +23,11 @@ Test with MCP Inspector pointing to your deployed `/mcp` URL.
 
 ## Features status
 - M1 Auth/profile: done (signup/login, diet, allergens, city, budget, per-user cart/orders)
-- M2 Commerce API: done (filters, ETA, lifecycle simulator, closed restaurant block, 120 restaurants / 3000 dishes seeded)
+- M2 Commerce API: done (filters, ETA, lifecycle simulator, closed restaurant block, real dataset v1: 120 restaurants R001-R120 / 3000 dishes D0001-D3000 in data/)
 - M3 MCP server: done (Streamable HTTP JSON-RPC, typed schemas, per-user auth, confirmation id)
 - M4 Genie agent: done (multi-turn make it two, clarifying question, preview + yes)
 - M5 Guardrails in code: done (allergen, diet/Jain, closed, >2000 flag, injection ignored)
-- M6 Evals: `python evals/run_evals.py` (25 intents)
+- M6 Evals: `python evals/run_evals.py` (40 intents from data/intents.json)
 - Bonus: Voice input button, Hinglish keywords
 
 ## Evals results
